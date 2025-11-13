@@ -1,0 +1,83 @@
+style.css
+/* style.css の全体コード例 */
+
+/* 全体のレイアウトとフォント */
+body {
+    font-family: 'Hiragino Kaku Gothic Pro', 'Arial', sans-serif; /* 日本語フォントを優先 */
+    text-align: center;
+    padding: 20px;
+    background-color: #f4f4f9; /* 背景をわずかにグレーに */
+}
+
+#quiz-container {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 上の句の表示 */
+#kami-no-ku {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 30px;
+    line-height: 1.5;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* 選択肢の配置 */
+#choices-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* ボタン間のスペース */
+}
+
+/* 選択肢ボタンの共通スタイル */
+.choice-button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1em;
+    background-color: #e0f7fa; /* 明るい水色 */
+    color: #00796b;
+    border: 2px solid #b2ebf2;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s; /* ホバー時の滑らかな変化 */
+}
+
+.choice-button:hover {
+    background-color: #b2ebf2; /* ホバー時にもっと明るく */
+}
+
+/* 正誤判定の色 (JavaScriptでクラスを付与) */
+.correct {
+    background-color: #a5d6a7 !important; /* 正解は緑色 */
+    color: #1b5e20;
+    border-color: #388e3c !important;
+}
+
+.incorrect {
+    background-color: #ffcdd2 !important; /* 不正解は赤色 */
+    color: #c62828;
+    border-color: #d32f2f !important;
+}
+
+#result-message {
+    margin: 20px 0;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+#next-button {
+    padding: 10px 25px;
+    font-size: 1.1em;
+    background-color: #4CAF50; /* 緑の強調色 */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
